@@ -1,0 +1,26 @@
+data:
+  sequence_length: 10
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+
+model:
+  transformer:
+    d_model: 64
+    nhead: 4
+    num_layers: 2
+    dropout: 0.1
+  lstm:
+    hidden_size: 128
+    num_layers: 2
+    dropout: 0.2
+
+training:
+  batch_size: 256
+  epochs: 20
+  lr: 1e-3
+  early_stopping_patience: 5
+
+drift:
+  psi_threshold: 0.2
+  monitor_window_days: 7
